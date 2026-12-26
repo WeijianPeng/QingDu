@@ -1,0 +1,45 @@
+﻿{
+  "manifest_version": 3,
+  "name": "轻读 · 中文朗读",
+  "version": "1.4.1",
+  "description": "点击朗读选中文字或网页正文，支持中文语音、语速和音量调节。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "icons": {
+    "16": "16.png",
+    "48": "48.png",
+    "128": "128.png"
+  },
+  "action": {
+    "default_title": "轻读 · 朗读选区或正文"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "commands": {
+    "pick": {
+      "suggested_key": {"default": "Alt+Shift+R"},
+      "description": "点击正文选择朗读起点"
+    },
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+Q"
+      }
+    },
+    "toggle": {
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      },
+      "description": "暂停或继续"
+    },
+    "stop": {
+      "suggested_key": {
+        "default": "Alt+Shift+X"
+      },
+      "description": "停止朗读"
+    }
+  }
+}
